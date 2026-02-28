@@ -1,2 +1,3 @@
 Git es un Sistema de Control de Versiones
 Git tiene una sintaxis de comandos sencilla y fácil de aprender
+Git es increíblemente rápido
